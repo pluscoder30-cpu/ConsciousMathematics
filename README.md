@@ -48,3 +48,4 @@ Replace the simulator with **real**, **calibrated** measurements:
 
 ## License
 MIT
+# **SOUL VECTOR TECH — SELF-FUNDED LAB**
